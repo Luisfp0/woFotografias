@@ -11,6 +11,8 @@ import { GalleryAuditions } from './pages/GalleryAuditions'
 import { GalleryPreWeddings } from './pages/GalleryPreWeddings'
 import { GalleryProducts } from './pages/GalleryProducts'
 import { GalleryWorkshops } from './pages/GalleryWorkshops'
+import { GallerySports } from './pages/GallerySports'
+import { GalleryNewBorn } from './pages/GalleryNewBorn'
 
 export const App = () => {
   return (
@@ -28,6 +30,8 @@ export const App = () => {
         <Route path="/gallery/pre_weddings" element={<GalleryPreWeddings />} />
         <Route path="/gallery/products" element={<GalleryProducts />} />
         <Route path="/gallery/workshops" element={<GalleryWorkshops />} />
+        <Route path="/gallery/sports" element={<GallerySports />} />
+        <Route path="/gallery/new_born" element={<GalleryNewBorn />} />
       </Routes>
       <Footer />
     </div>

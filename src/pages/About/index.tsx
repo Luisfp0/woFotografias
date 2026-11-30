@@ -1,10 +1,10 @@
-import { Link } from "react-router-dom"
-import profilePicture from "../../assets/about/profilePicture.jpg"
+import { Link } from 'react-router-dom'
+import profilePicture from '../../assets/about/profilePicture.jpg'
 
 export const About = () => {
   return (
     <section className="flex min-h-screen w-full flex-col items-center pt-20">
-      <div className="grid w-full max-w-7xl gap-10 lg:grid-cols-2 lg:items-start lg:gap-16 px-5">
+      <div className="grid w-full max-w-7xl gap-10 lg:grid-cols-2 lg:items-start lg:gap-16 px-5 pb-5">
         <div className="flex w-full flex-col items-start gap-10">
           <div className="flex w-full flex-col gap-10">
             <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-neutral-500">
@@ -54,12 +54,11 @@ export const About = () => {
             className="rounded-lg aspect-4/5 w-full object-cover object-center"
           />
           <figcaption className="absolute bottom-4 left-4 bg-white px-4 py-3 text-xs font-semibold uppercase tracking-[0.16em]">
-            Fotografia esportiva <span className="text-neutral-400">/</span>{" "}
+            Fotografia esportiva <span className="text-neutral-400">/</span>{' '}
             Goiânia
           </figcaption>
         </figure>
       </div>
-
     </section>
   )
 }

@@ -16,7 +16,7 @@ const categories = [
   { image: products, title: 'PRODUTOS', route: '/gallery/products' },
   { image: workShops, title: 'WORKSHOPS', route: '/gallery/workshops' },
   { image: sports, title: 'ESPORTES', route: '/gallery/sports' },
-  { image: births, title: 'NEWBORN', route: '/gallery/births' },
+  { image: births, title: 'NEWBORN', route: '/gallery/new_born' },
 ]
 
 export const GalleryCategoryGrid = () => {
@@ -24,12 +24,15 @@ export const GalleryCategoryGrid = () => {
     <main className="min-h-screen w-full flex justify-center pt-5">
       <div className="grid max-w-300 sm:grid-cols-1 md:grid-cols-2 gap-2 sm:gap-2 md:gap-0">
         {categories.map(({ image, title, route }) => (
-          <div key={title} className="group relative">
-            <Link to={`${route}`}>
+          <div
+            key={title}
+            className="group relative aspect-[3/2] overflow-hidden"
+          >
+            <Link to={`${route}`} className="h-full w-full">
               <img
                 src={image}
                 alt={title}
-                className="w-full max-h-80 object-cover transition group-hover:brightness-50"
+                className="h-full w-full object-cover transition group-hover:brightness-50"
               />
               <span
                 className="absolute inset-0 flex items-center justify-center text-sm md:text-md lg:text-xl font-semibold 
