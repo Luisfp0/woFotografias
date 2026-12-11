@@ -31,7 +31,7 @@ export const PortfolioShowcase = ({
             className="fixed inset-0 z-1 cursor-pointer bg-black peer modal-backdrop"
           />
           <img
-            className="fixed z-1 left-1/2 top-1/2 w-md sm:w-lg md:w-2xl lg:w-4xl -translate-x-1/2 -translate-y-1/2 rounded-3xl"
+            className="fixed left-1/2 top-1/2 z-1 w-[calc(100vw-2rem)] max-h-[calc(100dvh-8rem)] -translate-x-1/2 -translate-y-1/2 object-contain rounded-2xl sm:w-lg sm:rounded-3xl md:w-2xl lg:w-4xl"
             src={selectedImage.image}
             alt="Imagem ampliada"
           />
@@ -40,39 +40,30 @@ export const PortfolioShowcase = ({
             onClick={() => setSelectedImage(null)}
             aria-label="Fechar imagem ampliada"
             className="
-            fixed right-5 top-5 z-1 h-10 w-10 
-            cursor-pointer text-white 
-            transition-transform duration-200
-            peer-hover:text-black
-            peer-hover:scale-125"
+            fixed right-3 top-3 z-1 h-9 w-9 sm:right-5 sm:top-5 sm:h-10 sm:w-10
+            cursor-pointer text-white transition-transform duration-200
+            hover:scale-110 hover:text-black
+            peer-hover:scale-110 peer-hover:text-black"
           >
-            <CloseIcon className="h-full w-full hover:scale-125 hover:text-black" />
+            <CloseIcon className="h-full w-full" />
           </button>
           <button
             onClick={() => {
               handleNextPrevImage('next')
             }}
-            className="z-2 
-            fixed top-1/2 right-5 rotate-180
-            transition-transform duration-200
-            hover:scale-125
-            -translate-x-1/2 -translate-y-1/2
-            hover:cursor-pointer"
+            aria-label="Próxima imagem"
+            className="fixed right-3 top-1/2 z-2 flex h-10 w-10 -translate-y-1/2 rotate-180 items-center justify-center rounded-full bg-black/20 transition-transform duration-200 hover:scale-110 hover:cursor-pointer sm:right-5 sm:h-14 sm:w-14"
           >
-            <NextIcon className="h-15 w-15 text-white hover:text-black hover:scale-125" />
+            <NextIcon className="h-7 w-7 text-white hover:text-black sm:h-10 sm:w-10" />
           </button>
           <button
             onClick={() => {
               handleNextPrevImage('prev')
             }}
-            className="z-2
-            fixed top-1/2 left-15 
-            transition-transform duration-200
-            hover:scale-125
-            -translate-x-1/2 -translate-y-1/2
-            hover:cursor-pointer"
+            aria-label="Imagem anterior"
+            className="fixed left-3 top-1/2 z-2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-black/20 transition-transform duration-200 hover:scale-110 hover:cursor-pointer sm:left-5 sm:h-14 sm:w-14"
           >
-            <NextIcon className="h-15 w-15 text-white hover:text-black hover:scale-125" />
+            <NextIcon className="h-7 w-7 text-white hover:text-black sm:h-10 sm:w-10" />
           </button>
         </>
       )}
