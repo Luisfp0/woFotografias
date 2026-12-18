@@ -1,10 +1,11 @@
 import wo_logo from '../../../../public/wo_logo.png'
 import { Link } from 'react-router-dom'
+import { MobileMenu } from '../MobileMenu'
 
 export const Header = () => {
   return (
-    <div className="w-full px-16 gap-4 fixed z-1 bg-white">
-      <div className="flex items-center w-full">
+    <div className="w-full sm:px-5 md:px-10 lg:px-16 px-5 gap-4 fixed z-1 bg-white">
+      <div className="flex justify-between items-center w-full gap-10">
         <Link to="/home" aria-label="Página inicial">
           <img
             src={wo_logo}
@@ -13,8 +14,8 @@ export const Header = () => {
           />
         </Link>
         <nav
-          className="flex w-full justify-center"
-          aria-label="Navegação principal"
+          className="flex w-full hidden sm:hidden md:block lg:block"
+          aria-label="Navegação principal desktop"
         >
           <ul className="flex gap-6 text-xs font-bold md:text-sm lg:text-base">
             <li>
@@ -23,10 +24,9 @@ export const Header = () => {
             <li>
               <Link to="/gallery">Galerias</Link>
             </li>
-            {/* <li><Link to="/about">Sobre</Link></li>
-            <li><Link to="/testimonials">Depoimentos</Link></li> */}
           </ul>
         </nav>
+        <MobileMenu/>
       </div>
     </div>
   )
